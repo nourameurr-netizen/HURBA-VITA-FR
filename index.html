@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hurba Vita</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Accueil Hurba Vita">
+      <img class="brand-logo" src="imgs/logo.jpeg" alt="Logo Hurba Vita">
+      <span>Hurba Vita</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="shop.html">Boutique</a>
+      <a href="reviews.html">Avis</a>
+      <a href="about.html">À propos</a>
+    </nav>
+
+    <button class="cart-button" type="button" id="openCart" aria-label="Ouvrir le panier">
+      <span>Panier</span>
+      <strong id="cartCount">0</strong>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Bien-être naturel tunisien</p>
+        <h1>Hurba Vita</h1>
+        <p>Chez Hurba Vita, nous transformons les richesses naturelles en produits bien-être inspirés de la nature tunisienne.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="shop.html">Découvrir la boutique</a>
+          <a class="secondary-link" href="about.html">Notre histoire</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <div>
+        <p class="eyebrow">Nature, tradition, qualité</p>
+        <h2>Des plantes aux bienfaits souvent négligés.</h2>
+      </div>
+      <p>Chez Hurba Vita, nous transformons les richesses naturelles en produits bien-être inspirés de la nature tunisienne. Nos produits sont fabriqués à partir d'ingrédients soigneusement sélectionnés, comme les feuilles d'olivier et la camomille, afin de valoriser des plantes aux nombreux bienfaits souvent négligées.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Produits phares</p>
+          <h2>Nos mélanges naturels</h2>
+        </div>
+        <p>Oleavita et Herbacalm sont préparées avec soin pour accompagner vos routines bien-être au quotidien.</p>
+      </div>
+
+      <div class="product-grid product-preview" id="productGrid" data-limit="2" aria-live="polite"></div>
+      <a class="text-link" href="shop.html">Voir tous les produits</a>
+    </section>
+
+    <section class="section reviews">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Avis clients</p>
+          <h2>Ils apprécient Hurba Vita</h2>
+        </div>
+      </div>
+
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="stars" aria-label="5 sur 5">5 / 5</div>
+          <p>"Oleavita a un goût naturel et une belle fraîcheur. On sent que le produit est préparé avec soin."</p>
+          <strong>Amira B.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="5 sur 5">5 / 5</div>
+          <p>"Herbacalm est devenu mon rituel du soir. Doux, parfumé et très agréable."</p>
+          <strong>Yassine M.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="4 sur 5">4 / 5</div>
+          <p>"J'aime beaucoup l'idée de valoriser les plantes tunisiennes dans des produits simples et naturels."</p>
+          <strong>Inès K.</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-header">
+        <h2 id="cartTitle">Panier</h2>
+        <button class="icon-button" type="button" id="closeCart" aria-label="Fermer le panier">x</button>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Sous-total</span>
+          <strong id="cartTotal">0,000 TND</strong>
+        </div>
+        <button class="checkout-button" type="button" id="checkoutButton">Commander</button>
+        <p id="cartMessage" class="cart-message" role="status"></p>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div>
+      <p>Copyright Hurba Vita</p>
+      <p>Created by Nour Ameur, Nour El Houda Djelasii, Chaima Dhaouadi, Sarra Triki, Sarra Said.</p>
+    </div>
+    <div class="footer-motivation">
+      <strong>Motivation</strong>
+      <p>Chez Hurba Vita, nous transformons les richesses naturelles en produits bien-être inspirés de la nature tunisienne. Nos produits sont fabriqués à partir d'ingrédients soigneusement sélectionnés, comme les feuilles d'olivier et la camomille, afin de valoriser des plantes aux nombreux bienfaits souvent négligées.</p>
+      <p>Nous croyons en l'union entre tradition, qualité et respect de l'environnement pour créer des mélanges naturels, authentiques et préparés avec soin. Des tisanes aux poudres végétales, chaque produit reflète notre passion pour le bien-être et notre engagement envers une production plus durable.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avis | Hurba Vita</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Accueil Hurba Vita">
+      <img class="brand-logo" src="imgs/logo.jpeg" alt="Logo Hurba Vita">
+      <span>Hurba Vita</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="shop.html">Boutique</a>
+      <a href="reviews.html">Avis</a>
+      <a href="about.html">À propos</a>
+    </nav>
+    <button class="cart-button" type="button" id="openCart" aria-label="Ouvrir le panier">
+      <span>Panier</span>
+      <strong id="cartCount">0</strong>
+    </button>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Avis</p>
+      <h1>Des retours simples et authentiques.</h1>
+      <p>Les clients apprécient nos mélanges naturels, leur parfum végétal et notre approche inspirée du terroir tunisien.</p>
+    </section>
+
+    <section class="section reviews">
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="stars" aria-label="5 sur 5">5 / 5</div>
+          <p>"Oleavita a un goût naturel et une belle fraîcheur. On sent que le produit est préparé avec soin."</p>
+          <strong>Amira B.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="5 sur 5">5 / 5</div>
+          <p>"Herbacalm est devenu mon rituel du soir. Doux, parfumé et très agréable."</p>
+          <strong>Yassine M.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="4 sur 5">4 / 5</div>
+          <p>"J'aime beaucoup l'idée de valoriser les plantes tunisiennes dans des produits simples et naturels."</p>
+          <strong>Inès K.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="5 sur 5">5 / 5</div>
+          <p>"Le packaging est élégant et le produit correspond très bien à l'esprit naturel de la marque."</p>
+          <strong>Sarra T.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="5 sur 5">5 / 5</div>
+          <p>"J'apprécie la composition courte et l'utilisation de plantes que l'on connaît bien en Tunisie."</p>
+          <strong>Mehdi R.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="4 sur 5">4 / 5</div>
+          <p>"Un bon produit pour ceux qui cherchent une alternative végétale, simple et locale."</p>
+          <strong>Nour H.</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-header">
+        <h2 id="cartTitle">Panier</h2>
+        <button class="icon-button" type="button" id="closeCart" aria-label="Fermer le panier">x</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Sous-total</span>
+          <strong id="cartTotal">0,000 TND</strong>
+        </div>
+        <button class="checkout-button" type="button" id="checkoutButton">Commander</button>
+        <p id="cartMessage" class="cart-message" role="status"></p>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div>
+      <p>Copyright Hurba Vita</p>
+      <p>Created by Nour Ameur, Nour El Houda Djelasii, Chaima Dhaouadi, Sarra Triki, Sarra Said.</p>
+    </div>
+    <div class="footer-motivation">
+      <strong>Motivation</strong>
+      <p>Chez Hurba Vita, nous transformons les richesses naturelles en produits bien-être inspirés de la nature tunisienne. Nos produits sont fabriqués à partir d'ingrédients soigneusement sélectionnés, comme les feuilles d'olivier et la camomille, afin de valoriser des plantes aux nombreux bienfaits souvent négligées.</p>
+      <p>Nous croyons en l'union entre tradition, qualité et respect de l'environnement pour créer des mélanges naturels, authentiques et préparés avec soin. Des tisanes aux poudres végétales, chaque produit reflète notre passion pour le bien-être et notre engagement envers une production plus durable.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
